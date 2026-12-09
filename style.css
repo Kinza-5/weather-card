@@ -1,0 +1,94 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+}
+
+.weather {
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 350px;
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    border-radius: 10px;
+}
+
+.card h1 {
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.card p {
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.summer {
+    background-image: url("https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=1400&q=85");
+}
+
+.rainy {
+    background-image: url("https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?w=1400&q=85");
+}
+
+.cloudy {
+    background-image: url("https://images.unsplash.com/photo-1499346030926-9a72daac6c63?w=1400&q=85");
+}
+
+.winter {
+    background-image: url("https://images.unsplash.com/photo-1457269449834-928af64c684d?w=1400&q=85");
+}
+
+.snowy {
+    background-image: url("https://images.unsplash.com/photo-1517299321609-52687d1bc55a?w=1400&q=85");
+}
+
+.stormy {
+    background-image: url("https://images.unsplash.com/photo-1500673922987-e212871fec22?w=1400&q=85");
+}
+
+.windy {
+    background-image: url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1400&q=85");
+}
+
+.foggy {
+    background-image: url("https://images.unsplash.com/photo-1511497584788-876760111969?w=1400&q=85");
+}
+
+.sunny {
+    background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1400&q=85");
+}
+
+.thunderstorm {
+    background-image: url("https://images.unsplash.com/photo-1519692933481-e162a57d6721?w=1400&q=85");
+}
+
+.spring {
+    background-image: url("https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=1400&q=85");
+}
+
+.autumn {
+    background-image: url("https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=1400&q=85");
+}
